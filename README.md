@@ -210,8 +210,9 @@ streamlit run app/app.py
 **Nikhil Borade**
 Aspiring Data Scientist | ML | NLP | GenAI
 
-🔗 GitHub: [https://github.com/nikhilborade0412](https://github.com/nikhilborade0412)
-🔗 LinkedIn: [https://www.linkedin.com/in/nikhilborade](https://www.linkedin.com/in/nikhilborade)
+🔗 GitHub: https://github.com/pavan-ahire
+
+🔗 LinkedIn: www.linkedin.com/in/pavan-ahire-260940364
 
 ---
 
