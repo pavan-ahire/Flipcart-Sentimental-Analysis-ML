@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛒 Flipkart Review Sentiment Analysis Dashboard
 
 _Analyzing customer sentiment from Flipkart product reviews using NLP, Machine Learning, and Streamlit._
@@ -219,3 +220,6 @@ Aspiring Data Scientist | ML | NLP | GenAI
 Special thanks to **Innomatics Research Labs** for providing hands-on industry-oriented training.
 Heartfelt gratitude to my mentors for their guidance and continuous support throughout this project.
 
+=======
+# Flipcart-Sentimental-Analysis-ML
+>>>>>>> 8343a456cd1d4666b0c81b30db9106ebd44e66ab
